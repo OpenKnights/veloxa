@@ -22,6 +22,8 @@
 
 ## 📦 Installation
 
+Veloxa ships as an ES module. Use ESM `import` syntax to load it.
+
 ```bash
 # npm
 npm install veloxa
@@ -45,7 +47,7 @@ import { veloxa } from 'veloxa'
 const data = await veloxa('https://api.example.com/users')
 
 // POST request with JSON body
-const user = await veloxa('https://api.example.com/users', {
+await veloxa('https://api.example.com/users', {
   method: 'POST',
   body: {
     name: 'John Doe',

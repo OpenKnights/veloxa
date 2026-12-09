@@ -22,6 +22,8 @@
 
 ## 📦 安装
 
+Veloxa 仅发布 ES 模块，请使用 ESM 的 `import` 语法导入。
+
 ```bash
 # npm
 npm install veloxa
@@ -45,7 +47,7 @@ import { veloxa } from 'veloxa'
 const data = await veloxa('https://api.example.com/users')
 
 // 带 JSON body 的 POST 请求
-const user = await veloxa('https://api.example.com/users', {
+await veloxa('https://api.example.com/users', {
   method: 'POST',
   body: {
     name: 'John Doe',

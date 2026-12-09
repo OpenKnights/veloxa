@@ -1,8 +1,18 @@
 {
   "name": "veloxa",
-  "version": "2.0.0",
-  "description": "Veloxa is a fast, native request library based on the Fetch API.",
   "type": "module",
+  "version": "3.0.0",
+  "description": "Veloxa is a fast, native request library based on the Fetch API.",
+  "author": "king-3 <w2196592083@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/OpenKnights/veloxa#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OpenKnights/veloxa.git"
+  },
+  "bugs": {
+    "url": "https://github.com/OpenKnights/veloxa/issues"
+  },
   "keywords": [
     "veloxa",
     "fetch",
@@ -13,32 +23,21 @@
     "typescript",
     "lightweight"
   ],
-  "license": "MIT",
-  "homepage": "https://github.com/OpenKnights/veloxa#readme",
-  "bugs": {
-    "url": "https://github.com/OpenKnights/veloxa/issues"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/OpenKnights/veloxa.git"
-  },
-  "author": "king-3 <w2196592083@gmail.com>",
-  "files": [
-    "dist"
-  ],
-  "main": "./dist/index.cjs",
-  "module": "./dist/index.mjs",
-  "types": "./dist/index.d.ts",
   "exports": {
     ".": {
-      "types": "./dist/index.d.ts",
-      "require": "./dist/index.cjs",
+      "types": "./dist/index.d.mts",
       "import": "./dist/index.mjs"
     }
   },
+  "main": "./dist/index.mjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.mts",
+  "files": [
+    "dist"
+  ],
   "scripts": {
-    "play": "play",
-    "build": "tsx scripts/build.ts",
+    "play": "tsx playground/index.ts",
+    "build": "tsdown",
     "test": "vitest",
     "lint": "eslint",
     "lint:fix": "eslint --fix",
@@ -52,17 +51,15 @@
     "ufo": "^1.6.1"
   },
   "devDependencies": {
-    "@king-3/eslint-config": "^4.3.0",
-    "@king-3/play-tsx": "^2.0.0",
-    "@king-3/prettier-config": "^3.4.0",
+    "@king3/eslint-config": "^7.1.1",
+    "@king3/prettier-config": "^2.1.1",
     "@types/node": "^24.5.2",
-    "ansis": "^4.2.0",
-    "better-mock-server": "^1.1.0",
+    "better-mock-server": "^1.2.0",
     "bumpp": "^10.2.3",
-    "eslint": "^9.39.1",
+    "eslint": "^10.8.0",
     "h3": "2.0.1-rc.5",
-    "prettier": "^3.6.2",
-    "tsdown": "^0.16.6",
+    "prettier": "^3.9.6",
+    "tsdown": "^0.22.14",
     "tsx": "^4.20.6",
     "typescript": "^5.9.3",
     "vitest": "^3.2.4"

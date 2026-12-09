@@ -118,8 +118,7 @@ export async function callInterceptor<C extends VeloxaContext = VeloxaContext>(
   if (!context.options[type]) return
 
   const hooks = context.options[type] as
-    | VeloxaInterceptor<C>
-    | VeloxaInterceptor<C>[]
+    VeloxaInterceptor<C> | VeloxaInterceptor<C>[]
 
   if (Array.isArray(hooks)) {
     for (const hook of hooks) {

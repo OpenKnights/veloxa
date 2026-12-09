@@ -34,8 +34,7 @@ export interface VeloxaResponse<T> extends Response {
  * Extends standard RequestInit with Veloxa-specific features
  */
 export interface VeloxaOptions<R extends ResponseType = ResponseType, T = any>
-  extends Omit<RequestInit, 'body'>,
-    VeloxaInterceptors<T, R> {
+  extends Omit<RequestInit, 'body'>, VeloxaInterceptors<T, R> {
   /** Base URL to prepend to request URLs */
   baseURL?: string
   /** Request timeout in milliseconds */
